@@ -247,6 +247,17 @@ nav_order: 4
         <div class="course-notice__item">
           <p class="course-notice__title">
             <i class="fas fa-bullhorn" aria-hidden="true"></i>
+            Assignment 3：扩散模型实践——DDPM 与 DDIM，<a href="https://xiepengyu2004.github.io/ai-introduction-course/#/assignments/assignment3" target="_blank" rel="noopener noreferrer">点击查看作业详情</a>
+          </p>
+          <p class="course-notice__deadlines">
+            <span><strong>Soft DDL：</strong>2026 年 12 月 10 日 23:59</span>
+            <span><strong>Hard DDL：</strong>2026 年 12 月 20 日 23:59</span>
+            <span>以上时间均为北京时间（UTC+8）。</span>
+          </p>
+        </div>
+        <div class="course-notice__item">
+          <p class="course-notice__title">
+            <i class="fas fa-bullhorn" aria-hidden="true"></i>
             Assignment 2.1 已经上线，<a href="https://xiepengyu2004.github.io/ai-introduction-course/#/assignments/assignment2.1" target="_blank" rel="noopener noreferrer">点击查看作业详情</a>
           </p>
           <p class="course-notice__deadlines">
@@ -335,7 +346,16 @@ nav_order: 4
       <div class="practice-grid">
         <div class="practice-item"><strong>Assignment 1</strong><span>课程作业</span></div>
         <div class="practice-item"><strong>Assignment 2</strong><span>课程作业</span></div>
-        <div class="practice-item"><strong>Assignment 3</strong><span>课程作业</span></div>
+        <div class="practice-item">
+          <strong>Assignment 3：扩散模型实践——DDPM 与 DDIM</strong>
+          <p><span>在二维 Swiss Roll 数据集上实现噪声预测网络、噪声调度器及扩散过程，训练 DDPM，并复用网络完成 DDIM 采样，通过 Chamfer Distance 和可视化比较生成效果。</span></p>
+          <p><span>提交已填写 TODO 并运行的 DDPM_DDIM.ipynb 与 PDF 实验报告，打包为“学号_assignment3.zip”。</span></p>
+          <div class="course-links">
+            <a class="course-link" href="https://xiepengyu2004.github.io/ai-introduction-course/#/assignments/assignment3" target="_blank" rel="noopener noreferrer">作业详情</a>
+            <a class="course-link" href="https://xiepengyu2004.github.io/ai-introduction-course/files/packages/assignment_3.zip" target="_blank" rel="noopener noreferrer">实验代码</a>
+            <a class="course-link" href="https://box.nju.edu.cn/u/d/a927a77a89fc41b5830d/" target="_blank" rel="noopener noreferrer">提交作业</a>
+          </div>
+        </div>
         <div class="practice-item"><strong>Final Project</strong><span>课程综合项目</span></div>
       </div>
     </section>
