@@ -430,6 +430,7 @@ My research interest broadly includes deep learning, computer vision and speech 
 
 <div class="news-scroll" markdown="1" role="region" aria-label="Recent news" tabindex="0">
 
+* <span class="news-date">2026.12</span> <span class="news-highlight">Four papers have been accepted to ICLR 2027.</span>
 * <span class="news-date">2026.12</span> <span class="news-highlight">I have been invited to serve as an Area Chair for ACM MM 2027.</span>
 * <span class="news-date">2026.12</span> <span class="news-highlight">恭喜张朱昊、汪李鑫获得第七届 CSIG 图像图形技术挑战赛总决赛季军！</span>
 * <span class="news-date">2026.12</span> <span class="news-highlight">Our paper "Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution" was accepted by AAAI 2027 (CCF-A). Congratulations Yuheng Xu!</span>
