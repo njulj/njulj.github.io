@@ -41,4 +41,6 @@ Image and video restoration and generation; multimodal perception and understand
 
 ## Academic Service
 
+Area Chair for ACM MM 2027.
+
 Reviewer for CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, AAAI, ACM MM, IEEE TMM, IEEE TCSVT, IJCV, and TIP.

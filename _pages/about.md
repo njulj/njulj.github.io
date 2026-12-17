@@ -430,6 +430,7 @@ My research interest broadly includes deep learning, computer vision and speech 
 
 <div class="news-scroll" markdown="1" role="region" aria-label="Recent news" tabindex="0">
 
+* <span class="news-date">2026.12</span> <span class="news-highlight">I have been invited to serve as an Area Chair for ACM MM 2027.</span>
 * <span class="news-date">2026.12</span> <span class="news-highlight">恭喜张朱昊、汪李鑫获得第七届 CSIG 图像图形技术挑战赛总决赛季军！</span>
 * <span class="news-date">2026.12</span> <span class="news-highlight">Our paper "Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution" was accepted by AAAI 2027 (CCF-A). Congratulations Yuheng Xu!</span>
 * <span class="news-date">2026.11</span> <span class="news-highlight">恭喜大三的雷业成、徐子轩和付云峰同学获得2026年度挑战杯“揭榜挂帅”——基于AI Agent开发范式的国产GPU大模型推理算子库优化赛题“擂主”（冠军）！</span>
@@ -633,6 +634,7 @@ Outstanding PhD candidate of Nanjing University （南京大学提升B计划）
 * AFAC2023金融智能挑战赛“优秀指导教师”
 
 ## Academic Services
+* Area Chair: ACM MM 2027
 * Reviewer
   * ICLR 2025, CVPR 2025, ICML 2025, ICCV 2025, MM 2025, NeurIPS 2025
   * CVPR 2024, ECCV 2024, MM 2024, ACCV 2024, NeurIPS 2024
