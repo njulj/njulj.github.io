@@ -150,6 +150,14 @@ You can also find my articles on [Google Scholar](https://scholar.google.com/cit
 <span class="corresponding-note"><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span> indicates the corresponding author</span>
 
 ### 2027
+* <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">SwiftVR: Real-Time One-Step Generative Video Restoration.</span> Jiaqi Yan, Xiangyu Chen, Xinlin Zhong, Haibin Huang, **Jie Liu**, Jiantao Zhou, and Xuelong Li. **ICLR**, 2027.
+
+* <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">RestoreSteer: Adaptive Flow Control for Faithful Image Restoration.</span> Jinwen Liang, **Jie Liu**<span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, and Jie Tang<span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>. **ICLR**, 2027.
+
+* <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">Localizing Failures: Hallucination-Grounded Preference Learning for Faithful Generative Super-Resolution.</span> Zhuhao Zhang, **Jie Liu**<span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, and Jie Tang. **ICLR**, 2027.
+
+* <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">CER-RVS: Contrastive Evidence Reflection for Agentic Referring Video Object Segmentation.</span> Shuyan Yang, Zhenguang Wang, Jie Tang, and **Jie Liu**<span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>. **ICLR**, 2027.
+
 * <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">Adaptive Knot Quantization with Usage-Weighted Error for Efficient Look-Up Table Compression in Image Super-Resolution.</span> Yuheng Xu, **Jie Liu**<span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, and Tong Lu. **AAAI**, 2027.
 
 ### 2026
