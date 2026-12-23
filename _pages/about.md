@@ -3,7 +3,12 @@ layout: about
 permalink: /
 title: About
 nav: false
-subtitle: <span class="academic-title">助理教授 (特聘研究员) · 博导</span><br><a href="https://is.nju.edu.cn/">School of Intelligence Science and Technology</a><br>Nanjing University, Suzhou · Jiangsu, China<br>Email&#58; <a href="mailto:liujie@nju.edu.cn">liujie@nju.edu.cn</a>
+subtitle: >-
+  <span class="academic-title" lang="zh-CN">助理教授 (特聘研究员) · 博导</span><br>
+  <span class="academic-title" lang="en">Assistant Professor · Ph.D. Supervisor</span><br>
+  <a href="https://is.nju.edu.cn/">School of Intelligence Science and Technology</a><br>
+  Nanjing University, Suzhou · Jiangsu, China<br>
+  Email&#58; <a href="mailto:liujie@nju.edu.cn">liujie@nju.edu.cn</a>
 profile:
   align: right
   image: prof_pic.jpg
@@ -90,8 +95,15 @@ redirect_from:
     font-weight: 550;
   }
 
-  .post-header {
-    padding-right: 30%;
+  @media (min-width: 577px) {
+    .post-header {
+      float: left;
+      width: 70%;
+    }
+
+    .post > article > .clearfix {
+      clear: left;
+    }
   }
 
   .about-community {
@@ -227,7 +239,7 @@ redirect_from:
   .profile {
     position: relative;
     z-index: 1;
-    margin-top: -5.1rem;
+    margin-top: 0.45rem;
     width: 27%;
   }
 
@@ -381,10 +393,6 @@ redirect_from:
   }
 
   @media (max-width: 576px) {
-    .post-header {
-      padding-right: 0;
-    }
-
     .news-scroll {
       max-height: 41rem;
     }
@@ -565,7 +573,7 @@ My research interest broadly includes deep learning, computer vision and speech 
       <div class="paper-title">GLAD: Generative Language-Assisted Visual Tracking for Low-Semantic Templates</div>
       <div class="paper-authors">Xingyu Luo, Yidong Cai, <strong>Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, Jie Tang, Gangshan Wu, and Limin Wang</div>
       <div class="paper-venue"><em>IJCV 2026</em></div>
-      <div class="paper-links"><a href="https://link.springer.com/article/10.1007/s11263-026-02774-7">Paper</a><a href="https://github.com/Confetti-lxy/GLAD">Code</a><a class="github-stars" href="https://github.com/Confetti-lxy/GLAD/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>6</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=12234264164430183184" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>2</a></div>
+      <div class="paper-links"><a href="https://link.springer.com/article/10.1007/s11263-026-02774-7">Paper</a><a href="https://github.com/Confetti-lxy/GLAD">Code</a><a class="github-stars" href="https://github.com/Confetti-lxy/GLAD/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>6</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=12234264164430183184" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>3</a></div>
     </div>
   </div>
   <div class="featured-publication">
@@ -574,7 +582,7 @@ My research interest broadly includes deep learning, computer vision and speech 
       <div class="paper-title">Disentangled Textual Priors for Diffusion-based Image Super-Resolution</div>
       <div class="paper-authors">Lei Jiang, Xin Liu, Xinze Tong, Zhiliang Li, <strong>Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, Jie Tang, and Gangshan Wu</div>
       <div class="paper-venue"><em>CVPR 2026</em></div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2603.07430">PDF</a><a href="https://github.com/JL6666JL/DTPSR">Code</a><a class="github-stars" href="https://github.com/JL6666JL/DTPSR/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>18</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=1602891317005625924" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>1</a></div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2603.07430">PDF</a><a href="https://github.com/JL6666JL/DTPSR">Code</a><a class="github-stars" href="https://github.com/JL6666JL/DTPSR/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>19</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=1602891317005625924" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>3</a></div>
     </div>
   </div>
   <div class="featured-publication">
@@ -583,7 +591,7 @@ My research interest broadly includes deep learning, computer vision and speech 
       <div class="paper-title">In-the-wild Audio Spatialization with Flexible Text-guided Localization</div>
       <div class="paper-authors">Tianrui Pan, <strong>Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, Zewen Huang, Jie Tang, and Gangshan Wu</div>
       <div class="paper-venue"><em>ACL 2025 Main (Oral)</em></div>
-      <div class="paper-links"><a href="https://arxiv.org/pdf/2506.00927">PDF</a><a href="https://github.com/Alice01010101/TASU">Code</a><a class="github-stars" href="https://github.com/Alice01010101/TASU/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>11</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=13634392053545912425" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>6</a></div>
+      <div class="paper-links"><a href="https://arxiv.org/pdf/2506.00927">PDF</a><a href="https://github.com/Alice01010101/TASU">Code</a><a class="github-stars" href="https://github.com/Alice01010101/TASU/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>11</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=13634392053545912425" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>9</a></div>
     </div>
   </div>
   <div class="featured-publication">
@@ -592,7 +600,7 @@ My research interest broadly includes deep learning, computer vision and speech 
       <div class="paper-title">CATANet: Efficient Content-Aware Token Aggregation for Lightweight Image Super-Resolution</div>
       <div class="paper-authors">Xin Liu, <strong>Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, Jie Tang, and Gangshan Wu</div>
       <div class="paper-venue"><em>CVPR 2025</em></div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2503.06896">PDF</a><a href="https://github.com/EquationWalker/CATANet">Code</a><a class="github-stars" href="https://github.com/EquationWalker/CATANet/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>239</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=6564347727405235652" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>133</a></div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2503.06896">PDF</a><a href="https://github.com/EquationWalker/CATANet">Code</a><a class="github-stars" href="https://github.com/EquationWalker/CATANet/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>243</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=6564347727405235652" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>166</a></div>
     </div>
   </div>
   <div class="featured-publication">
@@ -601,7 +609,7 @@ My research interest broadly includes deep learning, computer vision and speech 
       <div class="paper-title">Robust Object Modeling for Visual Tracking</div>
       <div class="paper-authors">Yidong Cai, <strong>Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, Jie Tang, and Gangshan Wu</div>
       <div class="paper-venue"><em>ICCV 2023</em></div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2308.05140">PDF</a><a href="https://github.com/dawnyc/ROMTrack">Code</a><a class="github-stars" href="https://github.com/dawnyc/ROMTrack/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>49</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=16959695817106881254" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>287</a></div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2308.05140">PDF</a><a href="https://github.com/dawnyc/ROMTrack">Code</a><a class="github-stars" href="https://github.com/dawnyc/ROMTrack/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>50</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=16959695817106881254" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>310</a></div>
     </div>
   </div>
   <div class="featured-publication">
@@ -610,7 +618,7 @@ My research interest broadly includes deep learning, computer vision and speech 
       <div class="paper-title">Residual Feature Aggregation Network for Image Super-Resolution</div>
       <div class="paper-authors"><strong>Jie Liu</strong>, Wenjie Zhang, Yuting Tang, Jie Tang, and Gangshan Wu</div>
       <div class="paper-venue"><em>CVPR 2020</em></div>
-      <div class="paper-links"><a href="https://openaccess.thecvf.com/content_CVPR_2020/html/Liu_Residual_Feature_Aggregation_Network_for_Image_Super-Resolution_CVPR_2020_paper.html">Paper</a><a href="https://github.com/njulj/RFANet">Code</a><a class="github-stars" href="https://github.com/njulj/RFANet/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>106</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=17474753560595458218" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>797</a></div>
+      <div class="paper-links"><a href="https://openaccess.thecvf.com/content_CVPR_2020/html/Liu_Residual_Feature_Aggregation_Network_for_Image_Super-Resolution_CVPR_2020_paper.html">Paper</a><a href="https://github.com/njulj/RFANet">Code</a><a class="github-stars" href="https://github.com/njulj/RFANet/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>106</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=17474753560595458218" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>809</a></div>
     </div>
   </div>
   <div class="featured-publication">
@@ -619,7 +627,7 @@ My research interest broadly includes deep learning, computer vision and speech 
       <div class="paper-title">Residual Feature Distillation Network for Lightweight Image Super-Resolution</div>
       <div class="paper-authors"><strong>Jie Liu</strong>, Jie Tang, and Gangshan Wu</div>
       <div class="paper-venue"><em>ECCVW 2020</em></div>
-      <div class="paper-links"><a href="https://link.springer.com/chapter/10.1007/978-3-030-67070-2_2">Paper</a><a href="https://github.com/njulj/RFDN">Code</a><a class="github-stars" href="https://github.com/njulj/RFDN/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>403</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=5480173376995974751" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>851</a></div>
+      <div class="paper-links"><a href="https://link.springer.com/chapter/10.1007/978-3-030-67070-2_2">Paper</a><a href="https://github.com/njulj/RFDN">Code</a><a class="github-stars" href="https://github.com/njulj/RFDN/stargazers" title="GitHub stars"><i class="fa-solid fa-star" aria-hidden="true"></i>406</a><a class="citation-count" href="https://scholar.google.com/scholar?oi=bibs&amp;hl=en&amp;cites=5480173376995974751" title="Google Scholar citations"><i class="ai ai-google-scholar" aria-hidden="true"></i>892</a></div>
     </div>
   </div>
 </div>
