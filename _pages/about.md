@@ -556,6 +556,8 @@ My research interest broadly includes deep learning, computer vision and speech 
 
 <h2 class="selected-publications-heading">Selected Publications <a href="/publications/">[Full List]</a></h2>
 
+<p>Our <a href="/publications/#2027">ICLR 2027 papers</a> cover real-time video restoration, image restoration, generative super-resolution, and referring video object segmentation. Our <a href="https://arxiv.org/abs/2612.26217">AAAI 2027 paper</a> explores how to compress look-up tables for image super-resolution.</p>
+
 <div class="featured-publications">
   <div class="featured-publication">
     <div class="preview"><img src="/assets/img/publication_preview/glad.png" alt="GLAD paper PDF preview"></div>

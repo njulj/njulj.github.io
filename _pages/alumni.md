@@ -67,6 +67,7 @@ nav_order: 6
 
 | 姓名 | 入学年级 | 进组后成果 | 当前状态 |
 | --- | --- | --- | --- |
+| Jinwen Liang | 2025 级 | 第一作者论文 [RestoreSteer](/publications/#2027) 获 ICLR 2027（CCF A）录用 | 组内学习中 |
 | Xingyu Luo | 2025 级 | MAC 2025 微动作分析挑战赛亚军；发表 1 篇 IJCV 2026（CCF A） | TeleAI实习 |
 | Xin Liu | 2025 级 | 发表 1 篇 CVPR 2025（CCF A）；参与 CVPR 2026 论文 Disentangled Textual Priors for Diffusion-based Image Super-Resolution（CCF A） | 组内学习+AMD实习 |
 | Tianrui Pan | 2022 级 | 发表 ACM MM 2024、ACL 2025 Main（Oral）和 ACM MM 2026 论文各 1 篇（均为 CCF A） | 阿里通义实习+腾讯混元实习（青云计划） |
@@ -79,7 +80,8 @@ nav_order: 6
 
 | 姓名 | 入学年级 | 进组后成果 | 当前状态 |
 | --- | --- | --- | --- |
-| Zhuhao Zhang | 2025 级 | 第七届 CSIG 图像图形技术挑战赛总决赛季军；2025 年“挑战杯”“人工智能+”挑战赛全国特等奖；2026 年华为终端“Camera学术之星”影像算法技术竞赛“生成式图像增强可控性挑战”赛道一等奖（冠军，奖金 ¥30,000） | 阿里实习 |
+| Shuyan Yang | 2026 级 | 第一作者论文 [CER-RVS](/publications/#2027) 获 ICLR 2027（CCF A）录用 | 组内学习中 |
+| Zhuhao Zhang | 2025 级 | 第一作者论文 [Localizing Failures](/publications/#2027) 获 ICLR 2027（CCF A）录用；第七届 CSIG 图像图形技术挑战赛总决赛季军；2025 年“挑战杯”“人工智能+”挑战赛全国特等奖；2026 年华为终端“Camera学术之星”影像算法技术竞赛“生成式图像增强可控性挑战”赛道一等奖（冠军，奖金 ¥30,000） | 阿里实习 |
 | Lixin Wang | 2025 级 | 第七届 CSIG 图像图形技术挑战赛总决赛季军；2026 年华为终端“Camera学术之星”影像算法技术竞赛“生成式图像增强可控性挑战”赛道一等奖（冠军，奖金 ¥30,000） | 荣耀实习 |
 | Lei Jiang | 2024 级 | 发表 1 篇 CVPR 2026（CCF A） | 小红书实习 |
 | Shijie Yang | 2023 级 | 发表 1 篇 Neural Networks 2025（CCF B） | 大疆 |
@@ -95,14 +97,14 @@ nav_order: 6
 
 | 姓名 | 进组时间 | 进组身份 | 进组后成果 | 当前状态 |
 | --- | --- | --- | --- | --- |
-| Yecheng Lei | 2026 | 大二 | CVPR 2026 NTIRE 高效图像超分辨率挑战赛季军；第八届开源创新大赛“基于 AI/Agent 的 NPU 算子自动生成”赛道三等奖 | 组内学习+清华实习 |
-| Zixuan Xu | 2026 | 大二 | 第八届开源创新大赛“基于 AI/Agent 的 NPU 算子自动生成”赛道三等奖 | 组内学习中 |
+| Yecheng Lei | 2026 | 大二 | CVPR 2026 NTIRE 高效图像超分辨率挑战赛季军；第八届开源创新大赛“基于 AI/Agent 的 NPU 算子自动生成”赛道三等奖；2026 年“挑战杯”揭榜挂帅专项赛国产 GPU 大模型推理算子库优化赛题擂主（冠军） | 组内学习+清华实习 |
+| Zixuan Xu | 2026 | 大二 | 第八届开源创新大赛“基于 AI/Agent 的 NPU 算子自动生成”赛道三等奖；2026 年“挑战杯”揭榜挂帅专项赛国产 GPU 大模型推理算子库优化赛题擂主（冠军） | 组内学习中 |
 | Qing Zhou | 2025 | 大二 | 2025 年“挑战杯”揭榜挂帅专项赛全国三等奖 | 准备出国 |
-| Yuheng Xu | 2024 | 大二 | 发表 1 篇 CVPR 2025（CCF A）；2025 年获批国家自然科学基金青年学生基础研究项目（本科生）：面向 LUT 超分辨率模型的纹理增强与存储压缩技术研究 | 南京大学读博 |
+| Yuheng Xu | 2024 | 大二 | 发表 1 篇 CVPR 2025（CCF A）；2025 年获批国家自然科学基金青年学生基础研究项目（本科生）：面向 LUT 超分辨率模型的纹理增强与存储压缩技术研究；第一作者论文 [Adaptive Knot Quantization](https://arxiv.org/abs/2612.26217) 获 AAAI 2027（CCF A）录用 | 南京大学读博 |
 | Yankai Lin | 2024 | 大二 | 2024 年昇腾 AI 原生创新算子挑战赛（S2 赛季）优秀奖 | 南京大学读研 |
 | Junyu Wu | 2024 | 大二 | ICPR 2024 多模态视觉模式识别挑战赛 Track 2 冠军；发表 1 篇 ICME 2025（CCF B） | 北京大学读研 |
 | Yuhao Chao | 2024 | 大三 | ICPR 2024 多模态视觉模式识别挑战赛 Track 2 冠军 | 上海交大读研 |
-| Jinwen Liang | 2023 | 大二 | AFAC 2023 金融智能挑战赛季军；AICAS 2024 Grand Challenge 亚军；2024 年“挑战杯”揭榜挂帅专项赛全国三等奖 | 南京大学读博 |
+| Jinwen Liang | 2023 | 大二 | AFAC 2023 金融智能挑战赛季军；AICAS 2024 Grand Challenge 亚军；2024 年“挑战杯”揭榜挂帅专项赛全国三等奖；第一作者论文 [RestoreSteer](/publications/#2027) 获 ICLR 2027（CCF A）录用 | 南京大学读博（组内学习中） |
 | Xingyu Luo | 2023 | 大二 | AICAS 2024 Grand Challenge 亚军；2024 年“挑战杯”揭榜挂帅专项赛全国三等奖；MAC 2025 微动作分析挑战赛亚军；发表 1 篇 IJCV 2026（CCF A） | 南京大学读博 |
 | Lu Shi | 2023 | 大二 | AFAC 2023 金融智能挑战赛季军；AICAS 2024 Grand Challenge 亚军 | 南京大学读研 |
 | Yuanze Sun | 2023 | 大二 | AICAS 2024 Grand Challenge 亚军 | 清华大学读研 |
