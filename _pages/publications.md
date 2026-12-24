@@ -31,7 +31,7 @@ nav_order: 2
     color: #ffad80;
   }
 
-  .corresponding-note {
+  .author-note {
     color: var(--global-text-color-light);
     font-size: 0.9rem;
   }
@@ -160,14 +160,14 @@ nav_order: 2
 
 You can also find my articles on [Google Scholar](https://scholar.google.com/citations?user=oab9IRYAAAAJ&hl=en).
 
-<span class="corresponding-note"><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span> indicates the corresponding author</span>
+<span class="author-note"><sup>&#42;</sup> Equal contribution &nbsp; <span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span> Corresponding author</span>
 
 ### 2027
 * <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">SwiftVR: Real-Time One-Step Generative Video Restoration.</span> Jiaqi Yan, Xiangyu Chen, Xinlin Zhong, Haibin Huang, <strong class="publication-author">Jie Liu</strong>, Jiantao Zhou, and Xuelong Li. **ICLR**, 2027.
 
 * <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">RestoreSteer: Adaptive Flow Control for Faithful Image Restoration.</span> Jinwen Liang, <strong class="publication-author">Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, and Jie Tang<span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>. **ICLR**, 2027.
 
-* <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">Localizing Failures: Hallucination-Grounded Preference Learning for Faithful Generative Super-Resolution.</span> Zhuhao Zhang, <strong class="publication-author">Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, and Jie Tang. **ICLR**, 2027.
+* <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">Localizing Failures: Hallucination-Grounded Preference Learning for Faithful Generative Super-Resolution.</span> Zhuhao Zhang<sup title="Equal contribution" aria-label="Equal contribution">&#42;</sup>, <strong class="publication-author">Jie Liu</strong><sup title="Equal contribution" aria-label="Equal contribution">&#42;</sup><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, and Jie Tang. **ICLR**, 2027.
 
 * <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">CER-RVS: Contrastive Evidence Reflection for Agentic Referring Video Object Segmentation.</span> Shuyan Yang, Zhenguang Wang, Jie Tang, and <strong class="publication-author">Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>. **ICLR**, 2027.
 
@@ -210,7 +210,7 @@ You can also find my articles on [Google Scholar](https://scholar.google.com/cit
 
 * <span class="pub-rank rank-a">CCF-A</span> [Video Frame Interpolation with Densely Queried Bilateral Correlation](https://arxiv.org/abs/2304.13596) Chang Zhou, <strong class="publication-author">Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, Jie Tang, and Gangshan Wu. **IJCAI**, 2023. <a class="publication-code" href="https://github.com/kinoud/DQBC" target="_blank" rel="external nofollow noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
 
-* <span class="pub-rank rank-a">CCF-A</span> [From Coarse to Fine: Hierarchical Pixel Integration for Lightweight Image Super-Resolution](https://arxiv.org/abs/2211.16776) <strong class="publication-author">Jie Liu</strong>, Chao Chen, Jie Tang, and Gangshan Wu. **AAAI**, 2023. <a class="publication-code" href="https://github.com/passerer/HPINet" target="_blank" rel="external nofollow noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+* <span class="pub-rank rank-a">CCF-A</span> [From Coarse to Fine: Hierarchical Pixel Integration for Lightweight Image Super-Resolution](https://arxiv.org/abs/2211.16776) <strong class="publication-author">Jie Liu</strong><sup title="Equal contribution" aria-label="Equal contribution">&#42;</sup>, Chao Chen<sup title="Equal contribution" aria-label="Equal contribution">&#42;</sup>, Jie Tang, and Gangshan Wu. **AAAI**, 2023. <a class="publication-code" href="https://github.com/passerer/HPINet" target="_blank" rel="external nofollow noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
 
 ### 2022
 * <span class="pub-rank rank-b">CCF-B</span> [Two Strategies Toward Lightweight Image Super-Resolution](https://ieeexplore.ieee.org/abstract/document/9746192/) Zongcai Du, <strong class="publication-author">Jie Liu</strong>, Jie Tang, Gangshan Wu. **ICASSP**, 2022.
