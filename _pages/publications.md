@@ -163,6 +163,8 @@ You can also find my articles on [Google Scholar](https://scholar.google.com/cit
 <span class="author-note"><sup>&#42;</sup> Equal contribution &nbsp; <span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span> Corresponding author</span>
 
 ### 2027
+* <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">CATANetV2: Bridging Long-Range Dependencies via Content-Aware Token Aggregation for Image Super-Resolution.</span> Xin Liu, <strong class="publication-author">Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, Jie Tang, Gangshan Wu, and Limin Wang. **IEEE TPAMI**, 2027.
+
 * <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">SwiftVR: Real-Time One-Step Generative Video Restoration.</span> Jiaqi Yan, Xiangyu Chen, Xinlin Zhong, Haibin Huang, <strong class="publication-author">Jie Liu</strong>, Jiantao Zhou, and Xuelong Li. **ICLR**, 2027.
 
 * <span class="pub-rank rank-a">CCF-A</span> <span class="publication-title">RestoreSteer: Adaptive Flow Control for Faithful Image Restoration.</span> Jinwen Liang, <strong class="publication-author">Jie Liu</strong><span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>, and Jie Tang<span class="corresponding-mark" title="Corresponding author" aria-label="Corresponding author">&#9993;&#65038;</span>. **ICLR**, 2027.
